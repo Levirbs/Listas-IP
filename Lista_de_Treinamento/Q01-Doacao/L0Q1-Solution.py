@@ -1,7 +1,7 @@
-P = int(input())  # Quantidade total de packs de ferro
+P = int(input()) 
 
-V = P // 3  # Quantidade de packs para cada vila (divisão inteira)
-F = P % 3   # Quantidade de packs a serem descartados (resto da divisão)
+V = P // 3 
+F = P % 3 
 
 print(str(V))
 print(str(F))

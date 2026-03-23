@@ -23,15 +23,6 @@ Este repositório contém as soluções para as listas de exercícios da discipl
 - Prof. Sérgio Castelo Branco Soares
 - Prof. Luiz Augusto de Macedo Morais
 
-## Como Utilizar
-
-Para cada questão, você pode:
-
-1. Ler o enunciado no arquivo `questao.pdf`
-2. Analisar a solução implementada em `solucao.py`
-3. Verificar se a solução está correta utilizando os casos de teste fornecidos
-4. Consultar o README da questão para entender a abordagem utilizada
-
 ## Aviso
 
 Este repositório tem propósito educacional. As soluções são disponibilizadas para estudo e referência.
