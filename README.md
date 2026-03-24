@@ -22,11 +22,6 @@ Este repositório contém as soluções para as listas de exercícios da discipl
 - Prof. Ricardo Massa Ferreira de Lima
 - Prof. Sérgio Castelo Branco Soares
 - Prof. Luiz Augusto de Macedo Morais
-
-## Aviso
-
-Este repositório tem propósito educacional. As soluções são disponibilizadas para estudo e referência.
-
 ---
 
 © 2024 Levi - Ciência da Computação
